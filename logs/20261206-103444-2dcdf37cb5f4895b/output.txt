@@ -25,3 +25,30 @@ True
 === #9 ===
 False
 False
+=== #10 ===
+True
+True
+=== #11 ===
+False
+True
+=== #12 ===
+True
+False
+=== #13 ===
+True
+True
+=== #14 ===
+False
+False
+=== #15 ===
+False
+True
+=== #16 ===
+True
+False
+=== #17 ===
+False
+True
+=== #18 ===
+False
+False
