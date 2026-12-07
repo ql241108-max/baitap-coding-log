@@ -1,0 +1,3 @@
+a=input().split()
+kq={}
+

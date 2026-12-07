@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-_6xrd6go\main.py", line 9, in <module>
+    if a in so and (a,i) not in kq:
+       ^^^^^^^
+TypeError: argument of type 'NoneType' is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-9uexb9by\main.py", line 9, in <module>
+    if a in so and (a,i) not in kq:
+       ^^^^^^^
+TypeError: argument of type 'NoneType' is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-5c93yat0\main.py", line 9, in <module>
+    if a in so and (a,i) not in kq:
+       ^^^^^^^
+TypeError: argument of type 'NoneType' is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8lpmckia\main.py", line 9, in <module>
+    if a in so and (a,i) not in kq:
+       ^^^^^^^
+TypeError: argument of type 'NoneType' is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-dpkbshy4\main.py", line 9, in <module>
+    if a in so and (a,i) not in kq:
+       ^^^^^^^
+TypeError: argument of type 'NoneType' is not iterable

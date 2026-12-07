@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-tde8fm8i\main.py", line 7, in <module>
+    kq.append(tuple(k-1,i))
+              ^^^^^^^^^^^^
+TypeError: tuple expected at most 1 argument, got 2
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-7wvw9e6l\main.py", line 7, in <module>
+    kq.append(tuple(k-1,i))
+              ^^^^^^^^^^^^
+TypeError: tuple expected at most 1 argument, got 2
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-j_bwb587\main.py", line 7, in <module>
+    kq.append(tuple(k-1,i))
+              ^^^^^^^^^^^^
+TypeError: tuple expected at most 1 argument, got 2
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-vauge7m6\main.py", line 7, in <module>
+    kq.append(tuple(k-1,i))
+              ^^^^^^^^^^^^
+TypeError: tuple expected at most 1 argument, got 2
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-vzsvlvwh\main.py", line 8, in <module>
+    pint(kq)
+    ^^^^
+NameError: name 'pint' is not defined. Did you mean: 'print'?
