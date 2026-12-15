@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ka_zty_o\main.py", line 10, in <module>
+    a.append(i)
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-p2kce9xk\main.py", line 10, in <module>
+    a.append(i)
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ti26lcrr\main.py", line 10, in <module>
+    a.append(i)
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-i_kc1ztk\main.py", line 10, in <module>
+    a.append(i)
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-x8btz86y\main.py", line 11, in <module>
+    for i in range(len(a)):
+                   ^^^^^^
+TypeError: object of type 'int' has no len()

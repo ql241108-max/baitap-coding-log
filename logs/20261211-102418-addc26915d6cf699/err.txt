@@ -1,0 +1,55 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-4wq5cu0v\main.py", line 6
+    print(a[i:in+m])
+              ^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-42et8kjr\main.py", line 6
+    print(a[i:in+m])
+              ^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-vxm_jd5u\main.py", line 6
+    print(a[i:in+m])
+              ^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8gz4z7mi\main.py", line 6
+    print(a[i:in+m])
+              ^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-2fi1i5dx\main.py", line 6
+    print(a[i:in+m])
+              ^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-fd4wqo7s\main.py", line 6
+    print(a[i:in+m])
+              ^^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ado1w07n\main.py", line 6
+    print(a[i:in+m])
+              ^^
+SyntaxError: invalid syntax
+=== #8 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-c5ub6zof\main.py", line 6
+    print(a[i:in+m])
+              ^^
+SyntaxError: invalid syntax
+=== #9 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-9mf_btgo\main.py", line 6
+    print(a[i:in+m])
+              ^^
+SyntaxError: invalid syntax
+=== #10 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-jomyllbl\main.py", line 6
+    print(a[i:in+m])
+              ^^
+SyntaxError: invalid syntax
+=== #11 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-1cdlkwf6\main.py", line 6
+    print(a[i:in+m])
+              ^^
+SyntaxError: invalid syntax

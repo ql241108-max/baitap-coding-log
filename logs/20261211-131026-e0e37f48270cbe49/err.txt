@@ -1,0 +1,30 @@
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-loszxvhp\main.py", line 4, in <module>
+    print(min(a[i:m]),end=" ")
+          ^^^^^^^^^^^
+ValueError: min() iterable argument is empty
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-w4p1atvv\main.py", line 4, in <module>
+    print(min(a[i:m]),end=" ")
+          ^^^^^^^^^^^
+ValueError: min() iterable argument is empty
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-048q45r_\main.py", line 4, in <module>
+    print(min(a[i:m]),end=" ")
+          ^^^^^^^^^^^
+ValueError: min() iterable argument is empty
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-16ochfs4\main.py", line 4, in <module>
+    print(min(a[i:m]),end=" ")
+          ^^^^^^^^^^^
+ValueError: min() iterable argument is empty
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-rts4rk7y\main.py", line 4, in <module>
+    print(min(a[i:m]),end=" ")
+          ^^^^^^^^^^^
+ValueError: min() iterable argument is empty

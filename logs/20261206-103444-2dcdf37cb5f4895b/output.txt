@@ -52,3 +52,57 @@ True
 === #18 ===
 False
 False
+=== #19 ===
+True
+True
+=== #20 ===
+False
+True
+=== #21 ===
+True
+False
+=== #22 ===
+True
+True
+=== #23 ===
+False
+False
+=== #24 ===
+False
+True
+=== #25 ===
+True
+False
+=== #26 ===
+False
+True
+=== #27 ===
+False
+False
+=== #28 ===
+True
+True
+=== #29 ===
+False
+True
+=== #30 ===
+True
+False
+=== #31 ===
+True
+True
+=== #32 ===
+False
+False
+=== #33 ===
+False
+True
+=== #34 ===
+True
+False
+=== #35 ===
+False
+True
+=== #36 ===
+False
+False

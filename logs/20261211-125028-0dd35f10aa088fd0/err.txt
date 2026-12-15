@@ -1,0 +1,18 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ufljp_sh\main.py", line 7, in <module>
+    for key,so in a.items():
+                  ^^^^^^^^^
+RuntimeError: dictionary changed size during iteration
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-7v4zgg7h\main.py", line 7, in <module>
+    for key,so in a.items():
+                  ^^^^^^^^^
+RuntimeError: dictionary changed size during iteration
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-iyjkgmtb\main.py", line 7, in <module>
+    for key,so in a.items():
+                  ^^^^^^^^^
+RuntimeError: dictionary changed size during iteration

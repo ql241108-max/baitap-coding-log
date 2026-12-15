@@ -1,0 +1,16 @@
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-mn29jpsq\main.py", line 13, in <module>
+    sum_scores_by_course(records)
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-mn29jpsq\main.py", line 3, in sum_scores_by_course
+    for course,score in records:
+        ^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-877gegwa\main.py", line 13, in <module>
+    sum_scores_by_course(records)
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-877gegwa\main.py", line 3, in sum_scores_by_course
+    for course,score in records:
+        ^^^^^^^^^^^^
+ValueError: not enough values to unpack (expected 2, got 1)

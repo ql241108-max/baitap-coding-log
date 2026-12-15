@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-z_p8ms1c\main.py", line 5
+    for i in a:
+    ^^^
+SyntaxError: expected 'except' or 'finally' block
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-wzt4it42\main.py", line 5
+    for i in a:
+    ^^^
+SyntaxError: expected 'except' or 'finally' block
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-fckjlx4y\main.py", line 5
+    for i in a:
+    ^^^
+SyntaxError: expected 'except' or 'finally' block
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-g5s3jn_q\main.py", line 5
+    for i in a:
+    ^^^
+SyntaxError: expected 'except' or 'finally' block
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-20we1_hl\main.py", line 5
+    for i in a:
+    ^^^
+SyntaxError: expected 'except' or 'finally' block

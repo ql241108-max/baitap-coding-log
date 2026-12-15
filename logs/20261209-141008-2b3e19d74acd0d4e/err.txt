@@ -1,0 +1,24 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-yph3e2rl\main.py", line 11, in <module>
+    chu,so=input().split
+    ^^^^^^
+TypeError: cannot unpack non-iterable builtin_function_or_method object
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-rbjrdozo\main.py", line 11, in <module>
+    chu,so=input().split
+    ^^^^^^
+TypeError: cannot unpack non-iterable builtin_function_or_method object
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-spin_toa\main.py", line 11, in <module>
+    chu,so=input().split
+    ^^^^^^
+TypeError: cannot unpack non-iterable builtin_function_or_method object
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-o0o8pwrr\main.py", line 11, in <module>
+    chu,so=input().split
+    ^^^^^^
+TypeError: cannot unpack non-iterable builtin_function_or_method object

@@ -1,0 +1,6 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-z3c5ezkk\main.py", line 4, in <module>
+    print(min(a[i:i+n-m]))
+          ^^^^^^^^^^^^^^^
+ValueError: min() iterable argument is empty

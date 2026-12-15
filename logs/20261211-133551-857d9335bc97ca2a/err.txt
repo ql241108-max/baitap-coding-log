@@ -1,0 +1,30 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-3z00uvf1\main.py", line 7
+    n=//2
+      ^^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-j_1y3eml\main.py", line 7
+    n=//2
+      ^^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-pqy_seak\main.py", line 7
+    n=//2
+      ^^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-kuq57yns\main.py", line 7
+    n=//2
+      ^^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-s7_jb81y\main.py", line 7
+    n=//2
+      ^^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-fqjcmx2v\main.py", line 7
+    n=//2
+      ^^
+SyntaxError: invalid syntax
