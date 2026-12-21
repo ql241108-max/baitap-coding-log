@@ -1,6 +1,0 @@
-=== #5 ===
-Traceback (most recent call last):
-  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-o2aed_ug\main.py", line 3, in <module>
-    c=map(int,input().split())
-              ^^^^^^^
-EOFError: EOF when reading a line

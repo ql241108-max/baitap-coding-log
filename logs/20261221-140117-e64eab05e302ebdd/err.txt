@@ -1,0 +1,54 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-z5180nna\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-z5180nna\main.py", line 5, in classifyNumber
+    if n%i==0:
+       ~^~
+ZeroDivisionError: integer modulo by zero
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8b284elm\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8b284elm\main.py", line 5, in classifyNumber
+    if n%i==0:
+       ~^~
+ZeroDivisionError: integer modulo by zero
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-4e06obd9\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-4e06obd9\main.py", line 5, in classifyNumber
+    if n%i==0:
+       ~^~
+ZeroDivisionError: integer modulo by zero
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-qu75lxxj\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-qu75lxxj\main.py", line 5, in classifyNumber
+    if n%i==0:
+       ~^~
+ZeroDivisionError: integer modulo by zero
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-pqr_jkgl\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-pqr_jkgl\main.py", line 5, in classifyNumber
+    if n%i==0:
+       ~^~
+ZeroDivisionError: integer modulo by zero
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-mewx4mz3\main.py", line 15, in <module>
+    print(classifyNumber(n))
+          ^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-mewx4mz3\main.py", line 5, in classifyNumber
+    if n%i==0:
+       ~^~
+ZeroDivisionError: integer modulo by zero

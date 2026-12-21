@@ -1,1 +1,0 @@
-chuoi=list(input().split())

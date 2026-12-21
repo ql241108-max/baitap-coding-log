@@ -1,6 +1,0 @@
-=== #5 ===
-Traceback (most recent call last):
-  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-rjrm_7_q\main.py", line 4, in <module>
-    print(min(a[i:i+n-m]),end="")
-          ^^^^^^^^^^^^^^^
-ValueError: min() iterable argument is empty

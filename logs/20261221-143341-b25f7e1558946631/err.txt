@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8n8iflqp\main.py", line 7, in <module>
+    if n in a:
+       ^^^^^^
+TypeError: argument of type 'int' is not iterable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-10we3x5w\main.py", line 7, in <module>
+    if n in a:
+       ^^^^^^
+TypeError: argument of type 'int' is not iterable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-rc0cid8c\main.py", line 7, in <module>
+    if n in a:
+       ^^^^^^
+TypeError: argument of type 'int' is not iterable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-r7r7bs9t\main.py", line 7, in <module>
+    if n in a:
+       ^^^^^^
+TypeError: argument of type 'int' is not iterable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-gpya7ivq\main.py", line 7, in <module>
+    if n in a:
+       ^^^^^^
+TypeError: argument of type 'int' is not iterable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-24x94v9m\main.py", line 7, in <module>
+    if n in a:
+       ^^^^^^
+TypeError: argument of type 'int' is not iterable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-zmiflmjq\main.py", line 7, in <module>
+    if n in a:
+       ^^^^^^
+TypeError: argument of type 'int' is not iterable
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-38mop8aj\main.py", line 7, in <module>
+    if n in a:
+       ^^^^^^
+TypeError: argument of type 'int' is not iterable
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-19qi_8em\main.py", line 7, in <module>
+    if n in a:
+       ^^^^^^
+TypeError: argument of type 'int' is not iterable
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-6mpo5j6k\main.py", line 7, in <module>
+    if n in a:
+       ^^^^^^
+TypeError: argument of type 'int' is not iterable

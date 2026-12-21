@@ -1,0 +1,60 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-_9z4j0nm\main.py", line 6, in <module>
+    a.append(str(a))
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-b839197v\main.py", line 6, in <module>
+    a.append(str(a))
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-hj52uqo8\main.py", line 6, in <module>
+    a.append(str(a))
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-pq0zs83b\main.py", line 6, in <module>
+    a.append(str(a))
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-9r3d0xe2\main.py", line 6, in <module>
+    a.append(str(a))
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-brafaoum\main.py", line 6, in <module>
+    a.append(str(a))
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-f_78n9jf\main.py", line 6, in <module>
+    a.append(str(a))
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-4ic03mjk\main.py", line 6, in <module>
+    a.append(str(a))
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ikmzr2ku\main.py", line 6, in <module>
+    a.append(str(a))
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-_nuz9l1k\main.py", line 6, in <module>
+    a.append(str(a))
+    ^^^^^^^^
+AttributeError: 'int' object has no attribute 'append'

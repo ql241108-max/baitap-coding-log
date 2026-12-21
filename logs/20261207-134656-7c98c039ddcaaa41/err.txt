@@ -1,6 +1,0 @@
-=== #4 ===
-Traceback (most recent call last):
-  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ed2o2y6z\main.py", line 6, in <module>
-    print(f"Calculated age is negative({current_year-sinh_nhat[2]})")
-                                        ~~~~~~~~~~~~^~~~~~~~~~~~~
-TypeError: unsupported operand type(s) for -: 'int' and 'str'
