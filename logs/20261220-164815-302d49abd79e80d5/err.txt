@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-0sco4c5k\main.py", line 4, in <module>
+    kl
+NameError: name 'kl' is not defined. Did you mean: 'sl'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-sm78off8\main.py", line 4, in <module>
+    kl
+NameError: name 'kl' is not defined. Did you mean: 'sl'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-l39ss64i\main.py", line 4, in <module>
+    kl
+NameError: name 'kl' is not defined. Did you mean: 'sl'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-mvg0hjq7\main.py", line 4, in <module>
+    kl
+NameError: name 'kl' is not defined. Did you mean: 'sl'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-d4nwv4sw\main.py", line 4, in <module>
+    kl
+NameError: name 'kl' is not defined. Did you mean: 'sl'?

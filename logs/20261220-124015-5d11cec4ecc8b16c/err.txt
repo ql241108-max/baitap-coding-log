@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-n1_3w51u\main.py", line 1, in <module>
+    a=list(map(int,input()))
+      ^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: ' '
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-nk_50mqx\main.py", line 1, in <module>
+    a=list(map(int,input()))
+      ^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: ' '
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-iv6pov9y\main.py", line 1, in <module>
+    a=list(map(int,input()))
+      ^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: ' '
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-y8sfwjno\main.py", line 1, in <module>
+    a=list(map(int,input()))
+      ^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: ' '
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-7n0nu9eg\main.py", line 1, in <module>
+    a=list(map(int,input()))
+      ^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: ' '
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-wl01l61t\main.py", line 1, in <module>
+    a=list(map(int,input()))
+      ^^^^^^^^^^^^^^^^^^^^^^
+ValueError: invalid literal for int() with base 10: ' '

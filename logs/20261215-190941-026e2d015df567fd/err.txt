@@ -1,0 +1,75 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-eed0doha\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-aq_1uew3\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-0bdti6ri\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ncg87vao\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-eqwuce9s\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #6 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-97igxw8f\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #7 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-yvdni5pb\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #8 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-mtczas38\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #9 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-dhgj7zig\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #10 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-7dspswsn\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #11 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-jmosu_x2\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #12 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-qs3m6jcp\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #13 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-405pduql\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #14 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-sv4ixxbk\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here
+=== #15 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-1pithymx\main.py", line 6
+    return *ds
+           ^^^
+SyntaxError: can't use starred expression here

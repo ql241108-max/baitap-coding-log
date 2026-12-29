@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-iayhfxiv\main.py", line 11, in <module>
+    l=sorted(l,values=True)
+      ^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'values' is an invalid keyword argument for sort()
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-bjgbqmuz\main.py", line 11, in <module>
+    l=sorted(l,values=True)
+      ^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'values' is an invalid keyword argument for sort()
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-yd9lehh4\main.py", line 11, in <module>
+    l=sorted(l,values=True)
+      ^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'values' is an invalid keyword argument for sort()
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-jnoh2att\main.py", line 11, in <module>
+    l=sorted(l,values=True)
+      ^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'values' is an invalid keyword argument for sort()
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-1zhh6xz8\main.py", line 11, in <module>
+    l=sorted(l,values=True)
+      ^^^^^^^^^^^^^^^^^^^^^
+TypeError: 'values' is an invalid keyword argument for sort()

@@ -1,0 +1,9 @@
+a=list(map(int,input().split()))
+b=[]
+
+kq=[]
+for i in a:
+  for j in b:
+    if i==j and i not in kq:
+      kq.append(i)
+print(kq)

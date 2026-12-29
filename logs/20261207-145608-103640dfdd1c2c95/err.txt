@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-f7ohsgwb\main.py", line 2
+    a=list(map(int,input().split()))
+    ^
+IndentationError: expected an indented block after 'try' statement on line 1
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-l0tm_8e7\main.py", line 2
+    a=list(map(int,input().split()))
+    ^
+IndentationError: expected an indented block after 'try' statement on line 1
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-fx35ntul\main.py", line 2
+    a=list(map(int,input().split()))
+    ^
+IndentationError: expected an indented block after 'try' statement on line 1
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-4mxqw32_\main.py", line 2
+    a=list(map(int,input().split()))
+    ^
+IndentationError: expected an indented block after 'try' statement on line 1
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-o7u2ju31\main.py", line 2
+    a=list(map(int,input().split()))
+    ^
+IndentationError: expected an indented block after 'try' statement on line 1

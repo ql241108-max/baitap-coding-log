@@ -1,0 +1,12 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-kh1e78j5\main.py", line 8, in <module>
+    if ka=="tang":
+       ^^
+NameError: name 'ka' is not defined. Did you mean: 'a'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-w4yt2gco\main.py", line 8, in <module>
+    if ka=="tang":
+       ^^
+NameError: name 'ka' is not defined. Did you mean: 'a'?

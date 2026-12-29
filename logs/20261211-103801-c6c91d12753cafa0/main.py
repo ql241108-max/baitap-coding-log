@@ -1,0 +1,12 @@
+def process_scores(data): 
+  tb=0
+  a=[]
+  for ten,diem in data:
+    tb+=diem
+  return tb
+  for ten,diem in data:
+    if diem > tb:
+      a.append(ten)
+  return sorted(a)
+data = eval(input())
+print(process_scores(data))

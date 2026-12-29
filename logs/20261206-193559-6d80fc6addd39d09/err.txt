@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-gah47rhf\main.py", line 5, in <module>
+    dem.append(c)
+    ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'append'
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-shwjgx65\main.py", line 5, in <module>
+    dem.append(c)
+    ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'append'
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-bso0vzrq\main.py", line 5, in <module>
+    dem.append(c)
+    ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'append'
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8ulb8lc5\main.py", line 5, in <module>
+    dem.append(c)
+    ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'append'
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-epc7v26c\main.py", line 5, in <module>
+    dem.append(c)
+    ^^^^^^^^^^
+AttributeError: 'dict' object has no attribute 'append'

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-zrbdwq3x\main.py", line 5
+    def surface_area(self):
+    ^^^
+IndentationError: expected an indented block after function definition on line 2
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-wzjukba1\main.py", line 5
+    def surface_area(self):
+    ^^^
+IndentationError: expected an indented block after function definition on line 2
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-4ghirk6t\main.py", line 5
+    def surface_area(self):
+    ^^^
+IndentationError: expected an indented block after function definition on line 2
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-2953q88v\main.py", line 5
+    def surface_area(self):
+    ^^^
+IndentationError: expected an indented block after function definition on line 2
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-_cfum1ss\main.py", line 5
+    def surface_area(self):
+    ^^^
+IndentationError: expected an indented block after function definition on line 2

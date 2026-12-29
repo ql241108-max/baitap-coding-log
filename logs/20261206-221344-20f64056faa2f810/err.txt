@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-4cod8yoy\main.py", line 5, in <module>
+    print(max(values(b)))
+              ^^^^^^
+NameError: name 'values' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-k7f20dao\main.py", line 5, in <module>
+    print(max(values(b)))
+              ^^^^^^
+NameError: name 'values' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-rvftpm5o\main.py", line 5, in <module>
+    print(max(values(b)))
+              ^^^^^^
+NameError: name 'values' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-renm5ump\main.py", line 5, in <module>
+    print(max(values(b)))
+              ^^^^^^
+NameError: name 'values' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8955etoo\main.py", line 5, in <module>
+    print(max(values(b)))
+              ^^^^^^
+NameError: name 'values' is not defined

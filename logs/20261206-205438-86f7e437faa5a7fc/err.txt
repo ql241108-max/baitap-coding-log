@@ -1,0 +1,885 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-fgjbkolj\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-t50d_k1n\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-a7szfw7e\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-j9kvvk_x\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-l2lv0z5z\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-_d0boxcr\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-mim_43os\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #8 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-5ixiv5y7\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #9 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-9hc36wc9\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #10 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-nd5_eahk\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #11 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-e7er04va\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #12 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-sl2c_s7t\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #13 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-9q3_3hhv\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #14 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-y2mbmmz9\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #15 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-hio_spaw\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #16 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-1fjt1qbm\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #17 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-4e4mplwv\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #18 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-_jg1kvdw\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #19 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-hnl0zrkd\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #20 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-hux1t_h7\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #21 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ps2k6zls\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #22 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-mvwi2qbf\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #23 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-gu3_e5ve\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #24 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-pawnj5_l\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #25 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-xsskzkzs\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #26 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-b6dyn7rj\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #27 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-qun4jsqk\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #28 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-k7e7n099\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #29 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-94iz5j44\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #30 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-vjq8r3a6\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #31 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-gij63bq5\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #32 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-71b53cvx\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #33 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-hqlan1qx\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #34 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-03xp7osh\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #35 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-vsfez7l9\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #36 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-f_esyqf1\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #37 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-gtxm28l2\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #38 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-twnbqsgk\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #39 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-wq3eofwa\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #40 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-75azmsf5\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #41 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-nfgk1n4b\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #42 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-h6767tg2\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #43 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-_a_6xf8f\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #44 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-jhx3rdki\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #45 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-adnzztx3\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #46 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-98bbox3h\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #47 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-emn382xd\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #48 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-dnh69750\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #49 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-1ikkvr45\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #50 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-d06ocor2\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #51 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-l7lj6q3m\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #52 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-euwd0uqk\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #53 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-qs4we84r\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #54 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-zjjkll1d\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #55 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-lxiudb9k\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #56 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-c2tcpo6s\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #57 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-f_89hz0c\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #58 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ke64fofd\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #59 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8b08o7jn\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #60 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-pytw_chs\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #61 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-nq84qkep\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #62 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-9_qogt8x\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #63 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-0ck1y5ce\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #64 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-41vfkbje\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #65 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ssdm2wrf\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #66 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-hswri9z8\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #67 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-50wef6p9\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #68 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-smf334_q\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #69 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-xw8iarnz\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #70 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-roc19jt1\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #71 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-tr6sgk27\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #72 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-cc5nuwhj\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #73 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-03yfsr8h\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #74 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-xfrmsf8i\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #75 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-0qe34y4u\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #76 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-nvfwngh3\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #77 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ool897hg\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #78 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-mbg3jc48\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #79 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-n8kzszqb\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #80 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-iqs1si3i\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #81 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-sup5ncm3\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #82 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-cn2tlpe6\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #83 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-bkis87_m\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #84 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ei5f7z8v\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #85 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ur5llb9g\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #86 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-2x79abf1\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #87 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-2vqou_mb\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #88 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-0hlbq_17\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #89 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-fhq3awks\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #90 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-jyop3tiu\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #91 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-xsi7f8lt\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #92 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-sabdcnni\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #93 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-lsqtizcc\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #94 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-yh5ouwiw\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #95 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ifidldkz\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #96 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-d014h423\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #97 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-crk9230z\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #98 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-pqjflnsz\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #99 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-0np_80hg\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #100 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8bgp1fnn\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #101 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-bhg9linh\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #102 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-wk729ocy\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #103 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-0rvk7d69\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #104 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-0jaguuok\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #105 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-htpl1u7h\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #106 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-_7rcdtgu\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #107 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ewrgnlkz\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #108 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-67jgvjri\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #109 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-qrbkvanm\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #110 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-uqxdqtar\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #111 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-7us_xd0z\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #112 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-0gt1scag\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #113 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-xswgyymx\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #114 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-6b1xvf60\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #115 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-9z0uyqq5\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #116 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-potatd33\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #117 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-pv3k8bjd\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #118 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-50q38tt8\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #119 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-gg5b_3ni\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #120 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-0w36ypnd\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #121 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-firm3cv2\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #122 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-d1nhn7q1\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #123 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-e80ik5zg\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #124 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8ey6ahkd\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #125 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-q4qmai8x\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #126 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-u5ml81ac\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #127 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-6mafs8rm\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #128 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-00q4j3x_\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #129 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-bg3kbslh\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #130 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-7jtio063\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #131 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-csu67biu\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #132 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-nig6vfm3\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #133 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-jzzwdrwe\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #134 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-qbv78llo\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #135 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-raan42ee\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #136 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-u_1vsfba\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #137 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-llxkygzx\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #138 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-5r3o4zwy\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #139 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-jvite_ir\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #140 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-k94h8e0l\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #141 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-z_d6tk70\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #142 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-iuxpf9ma\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #143 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-i_fg2gku\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #144 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-jbfalins\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #145 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-onwp2pa5\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #146 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-vofoodt7\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #147 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-vypbhh7l\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #148 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-4sotx4a7\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #149 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-j5wv76g8\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #150 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-lbnkuu3t\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #151 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ltne4kro\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #152 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-hqpfsg0m\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #153 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ghmnbsge\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #154 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-elo6tczj\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #155 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-yydxm8id\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #156 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-vj_z3126\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #157 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-briecdc5\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #158 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-kbxgd7ee\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #159 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ir4glnd5\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #160 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-4u_oluf7\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #161 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-36lr6j8y\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #162 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-9qtxh4ky\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #163 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-oewvvti6\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #164 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ev4cvj_s\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #165 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-zjqeat1s\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #166 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-org42223\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #167 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-_cwr6m2w\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #168 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-wepxbgph\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #169 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-7zwkbr7u\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #170 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-zcw8ymgd\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #171 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-wizuzztv\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #172 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-cvzzjh4v\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #173 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-avlvkbet\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #174 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-krx1l2gs\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #175 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-mbx8wuef\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #176 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-o19pcsws\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined
+=== #177 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-on6pgt76\main.py", line 1, in <module>
+    a
+NameError: name 'a' is not defined

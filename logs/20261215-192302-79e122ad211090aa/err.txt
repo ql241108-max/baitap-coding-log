@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-_y0q3z2a\main.py", line 12, in <module>
+    print(sl(ds))
+          ^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-_y0q3z2a\main.py", line 10, in sl
+    return f"{j} xuat hien nhieu nhat,som nhat,{k[j]} lan"
+                                                ^
+NameError: name 'k' is not defined. Did you mean: 'kt'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-sz9mk7cv\main.py", line 12, in <module>
+    print(sl(ds))
+          ^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-sz9mk7cv\main.py", line 10, in sl
+    return f"{j} xuat hien nhieu nhat,som nhat,{k[j]} lan"
+                                                ^
+NameError: name 'k' is not defined. Did you mean: 'kt'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8ipk4rka\main.py", line 12, in <module>
+    print(sl(ds))
+          ^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8ipk4rka\main.py", line 10, in sl
+    return f"{j} xuat hien nhieu nhat,som nhat,{k[j]} lan"
+                                                ^
+NameError: name 'k' is not defined. Did you mean: 'kt'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-2icfbmj4\main.py", line 12, in <module>
+    print(sl(ds))
+          ^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-2icfbmj4\main.py", line 10, in sl
+    return f"{j} xuat hien nhieu nhat,som nhat,{k[j]} lan"
+                                                ^
+NameError: name 'k' is not defined. Did you mean: 'kt'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-5a977qrn\main.py", line 12, in <module>
+    print(sl(ds))
+          ^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-5a977qrn\main.py", line 10, in sl
+    return f"{j} xuat hien nhieu nhat,som nhat,{k[j]} lan"
+                                                ^
+NameError: name 'k' is not defined. Did you mean: 'kt'?

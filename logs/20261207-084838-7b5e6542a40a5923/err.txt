@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-t0uepyds\main.py", line 5
+    if k-i in so and i,k-i not in kq:
+                      ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-gloeuuk1\main.py", line 5
+    if k-i in so and i,k-i not in kq:
+                      ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-lq14t_vt\main.py", line 5
+    if k-i in so and i,k-i not in kq:
+                      ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-76ok_hwl\main.py", line 5
+    if k-i in so and i,k-i not in kq:
+                      ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-cfxf3yn_\main.py", line 5
+    if k-i in so and i,k-i not in kq:
+                      ^
+SyntaxError: invalid syntax

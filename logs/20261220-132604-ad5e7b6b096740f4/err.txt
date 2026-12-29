@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-eqi35ov5\main.py", line 9
+    if kt(i)
+            ^
+SyntaxError: expected ':'
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-7xw8fvnw\main.py", line 9
+    if kt(i)
+            ^
+SyntaxError: expected ':'
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-sl2lcx20\main.py", line 9
+    if kt(i)
+            ^
+SyntaxError: expected ':'
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-55p1oqlh\main.py", line 9
+    if kt(i)
+            ^
+SyntaxError: expected ':'
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-yqyt_hzc\main.py", line 9
+    if kt(i)
+            ^
+SyntaxError: expected ':'

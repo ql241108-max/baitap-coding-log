@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-y46wc0e8\main.py", line 4, in <module>
+    c.append(a[i])
+    ^
+NameError: name 'c' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-i27qnpnp\main.py", line 4, in <module>
+    c.append(a[i])
+    ^
+NameError: name 'c' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-774x0gwk\main.py", line 4, in <module>
+    c.append(a[i])
+    ^
+NameError: name 'c' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ynyia5yc\main.py", line 4, in <module>
+    c.append(a[i])
+    ^
+NameError: name 'c' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-87f6ol5_\main.py", line 6, in <module>
+    c.sort()
+    ^
+NameError: name 'c' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-aha_edbm\main.py", line 4, in <module>
+    c.append(a[i])
+    ^
+NameError: name 'c' is not defined

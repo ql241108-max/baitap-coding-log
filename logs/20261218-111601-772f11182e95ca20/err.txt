@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-cfgf4dj9\main.py", line 10, in <module>
+    if a[c]==b[i] or a[c]==b[i-1]:
+       ~^^^
+IndexError: list index out of range
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ijc20s5v\main.py", line 10, in <module>
+    if a[c]==b[i] or a[c]==b[i-1]:
+       ~^^^
+IndexError: list index out of range
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ykfuph6_\main.py", line 10, in <module>
+    if a[c]==b[i] or a[c]==b[i-1]:
+       ~^^^
+IndexError: list index out of range
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-sfc4ay28\main.py", line 10, in <module>
+    if a[c]==b[i] or a[c]==b[i-1]:
+       ~^^^
+IndexError: list index out of range
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-lwckuwqx\main.py", line 10, in <module>
+    if a[c]==b[i] or a[c]==b[i-1]:
+       ~^^^
+IndexError: list index out of range

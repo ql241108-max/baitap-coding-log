@@ -1,0 +1,20 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-w8i5683f\main.py", line 2
+    sinh_nhat=input().split(-)
+                             ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-tcj6j1zo\main.py", line 2
+    sinh_nhat=input().split(-)
+                             ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-5yp8j03f\main.py", line 2
+    sinh_nhat=input().split(-)
+                             ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-bncgtv8s\main.py", line 2
+    sinh_nhat=input().split(-)
+                             ^
+SyntaxError: invalid syntax

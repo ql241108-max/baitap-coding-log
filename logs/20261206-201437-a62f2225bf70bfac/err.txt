@@ -1,0 +1,25 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-_d1jjjxt\main.py", line 1, in <module>
+    key
+NameError: name 'key' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-e2d8q2cu\main.py", line 1, in <module>
+    key
+NameError: name 'key' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ubon1yly\main.py", line 1, in <module>
+    key
+NameError: name 'key' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-vjhom3ny\main.py", line 1, in <module>
+    key
+NameError: name 'key' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-lzmnzpg9\main.py", line 1, in <module>
+    key
+NameError: name 'key' is not defined

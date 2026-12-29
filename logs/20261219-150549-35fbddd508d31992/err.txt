@@ -1,0 +1,12 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-rvmp0d9e\main.py", line 21, in <module>
+    kq=insert(i+dt,b[j])
+       ^^^^^^
+NameError: name 'insert' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-zs18c431\main.py", line 21, in <module>
+    kq=insert(i+dt,b[j])
+       ^^^^^^
+NameError: name 'insert' is not defined

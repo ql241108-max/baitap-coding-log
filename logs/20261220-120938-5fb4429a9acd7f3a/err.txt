@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-hbqa5l_7\main.py", line 2
+    dem={{:0,}:0,[:0,]:0,(:0,):0}
+          ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-52gzgohv\main.py", line 2
+    dem={{:0,}:0,[:0,]:0,(:0,):0}
+          ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ut69xk63\main.py", line 2
+    dem={{:0,}:0,[:0,]:0,(:0,):0}
+          ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-69royeoz\main.py", line 2
+    dem={{:0,}:0,[:0,]:0,(:0,):0}
+          ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-_m_sx8sk\main.py", line 2
+    dem={{:0,}:0,[:0,]:0,(:0,):0}
+          ^
+SyntaxError: invalid syntax

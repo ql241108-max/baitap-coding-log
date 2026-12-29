@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-i5zpor9v\main.py", line 3
+    print(len(str(a[1]))
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-sxo0r1ga\main.py", line 3
+    print(len(str(a[1]))
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-t2vcvys0\main.py", line 3
+    print(len(str(a[1]))
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-fb90vzmg\main.py", line 3
+    print(len(str(a[1]))
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-a3l7br6f\main.py", line 3
+    print(len(str(a[1]))
+         ^
+SyntaxError: '(' was never closed

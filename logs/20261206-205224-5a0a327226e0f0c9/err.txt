@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-wiibclkj\main.py", line 2
+    print(tuple(a[0]),tuple(a[-1]),tuple(a[::-1])
+         ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ni1vcg_v\main.py", line 2
+    print(tuple(a[0]),tuple(a[-1]),tuple(a[::-1])
+         ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-tgkscanq\main.py", line 2
+    print(tuple(a[0]),tuple(a[-1]),tuple(a[::-1])
+         ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-7teexy1h\main.py", line 2
+    print(tuple(a[0]),tuple(a[-1]),tuple(a[::-1])
+         ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-utu_odun\main.py", line 2
+    print(tuple(a[0]),tuple(a[-1]),tuple(a[::-1])
+         ^
+SyntaxError: '(' was never closed

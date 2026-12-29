@@ -1,0 +1,5 @@
+so=list(map(int,input().split()))
+for i in range(len(so)):
+  for c in range(i):
+    so[i]+=so[c]
+print(so)

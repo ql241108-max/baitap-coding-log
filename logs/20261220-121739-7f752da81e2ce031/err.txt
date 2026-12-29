@@ -1,0 +1,6 @@
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-uo5iy4fv\main.py", line 4, in <module>
+    dem[i]+=1 
+    ~~~^^^
+KeyError: '<'

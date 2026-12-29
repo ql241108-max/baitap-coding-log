@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-yw_f28q0\main.py", line 8
+    def next_day(self):
+    ^^^
+IndentationError: expected an indented block after function definition on line 5
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-kox5w9l7\main.py", line 8
+    def next_day(self):
+    ^^^
+IndentationError: expected an indented block after function definition on line 5
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-prip3rkm\main.py", line 8
+    def next_day(self):
+    ^^^
+IndentationError: expected an indented block after function definition on line 5
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-4ph3b6cr\main.py", line 8
+    def next_day(self):
+    ^^^
+IndentationError: expected an indented block after function definition on line 5
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-kxmr504d\main.py", line 8
+    def next_day(self):
+    ^^^
+IndentationError: expected an indented block after function definition on line 5

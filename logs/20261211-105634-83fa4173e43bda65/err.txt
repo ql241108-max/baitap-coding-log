@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-sd7ok__f\main.py", line 9, in <module>
+    so.append(i)
+    ^^
+NameError: name 'so' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-o9c37bm2\main.py", line 16, in <module>
+    so.append(i)
+    ^^
+NameError: name 'so' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-9182d19a\main.py", line 9, in <module>
+    so.append(i)
+    ^^
+NameError: name 'so' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-d32zwxjk\main.py", line 16, in <module>
+    so.append(i)
+    ^^
+NameError: name 'so' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-j34gi_m_\main.py", line 9, in <module>
+    so.append(i)
+    ^^
+NameError: name 'so' is not defined
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-2otb9cxz\main.py", line 16, in <module>
+    so.append(i)
+    ^^
+NameError: name 'so' is not defined

@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-cpucvn4f\main.py", line 3
+    print(so:-k)
+            ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-6vtlot7z\main.py", line 3
+    print(so:-k)
+            ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-emyj2azx\main.py", line 3
+    print(so:-k)
+            ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-y7finfbx\main.py", line 3
+    print(so:-k)
+            ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-cj3x6xui\main.py", line 3
+    print(so:-k)
+            ^
+SyntaxError: invalid syntax

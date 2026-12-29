@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-6ydot1sh\main.py", line 12, in <module>
+    print(sl(ds))
+          ^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-6ydot1sh\main.py", line 9, in sl
+    if kt[j]==max(value(kt)):
+                  ^^^^^
+NameError: name 'value' is not defined. Did you mean: 'False'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-25cqnlp_\main.py", line 12, in <module>
+    print(sl(ds))
+          ^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-25cqnlp_\main.py", line 9, in sl
+    if kt[j]==max(value(kt)):
+                  ^^^^^
+NameError: name 'value' is not defined. Did you mean: 'False'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-fr1iuacu\main.py", line 12, in <module>
+    print(sl(ds))
+          ^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-fr1iuacu\main.py", line 9, in sl
+    if kt[j]==max(value(kt)):
+                  ^^^^^
+NameError: name 'value' is not defined. Did you mean: 'False'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-adqxy0bw\main.py", line 12, in <module>
+    print(sl(ds))
+          ^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-adqxy0bw\main.py", line 9, in sl
+    if kt[j]==max(value(kt)):
+                  ^^^^^
+NameError: name 'value' is not defined. Did you mean: 'False'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-e66jp6qp\main.py", line 12, in <module>
+    print(sl(ds))
+          ^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-e66jp6qp\main.py", line 9, in sl
+    if kt[j]==max(value(kt)):
+                  ^^^^^
+NameError: name 'value' is not defined. Did you mean: 'False'?

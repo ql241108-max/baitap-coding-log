@@ -1,0 +1,10 @@
+def tim(ds,x):
+  dem=0
+  for i in range(len(ds)):
+    for j in range(i+1,len(ds)):
+      if ds[i]+ds[j]==x :
+        dem+=1     
+  return dem
+ds=list(map(int,input().split()))
+x=int(input())
+print(tim(ds,x))

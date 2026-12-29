@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-plalsmsn\main.py", line 10, in <module>
+    l=sorted(c,reverse=true)
+                       ^^^^
+NameError: name 'true' is not defined. Did you mean: 'True'?
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-7zf_mh97\main.py", line 10, in <module>
+    l=sorted(c,reverse=true)
+                       ^^^^
+NameError: name 'true' is not defined. Did you mean: 'True'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-9ecp677c\main.py", line 10, in <module>
+    l=sorted(c,reverse=true)
+                       ^^^^
+NameError: name 'true' is not defined. Did you mean: 'True'?
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-jctsz18l\main.py", line 10, in <module>
+    l=sorted(c,reverse=true)
+                       ^^^^
+NameError: name 'true' is not defined. Did you mean: 'True'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-zt_6rjws\main.py", line 10, in <module>
+    l=sorted(c,reverse=true)
+                       ^^^^
+NameError: name 'true' is not defined. Did you mean: 'True'?

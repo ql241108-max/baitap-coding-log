@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-uk38rr1f\main.py", line 3, in <module>
+    print(b[1])
+          ~^^^
+TypeError: 'set' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-sc9iwqge\main.py", line 3, in <module>
+    print(b[1])
+          ~^^^
+TypeError: 'set' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-k2f00y0x\main.py", line 3, in <module>
+    print(b[1])
+          ~^^^
+TypeError: 'set' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-11c60_2u\main.py", line 3, in <module>
+    print(b[1])
+          ~^^^
+TypeError: 'set' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-z_anpr_j\main.py", line 3, in <module>
+    print(b[1])
+          ~^^^
+TypeError: 'set' object is not subscriptable

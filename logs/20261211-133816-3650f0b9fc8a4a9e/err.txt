@@ -1,0 +1,18 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-58k9oqz3\main.py", line 14, in <module>
+    for key,so in kq.item():
+                  ^^^^^^^
+AttributeError: 'dict' object has no attribute 'item'. Did you mean: 'items'?
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-056x2wv2\main.py", line 14, in <module>
+    for key,so in kq.item():
+                  ^^^^^^^
+AttributeError: 'dict' object has no attribute 'item'. Did you mean: 'items'?
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-v6ilu1zv\main.py", line 14, in <module>
+    for key,so in kq.item():
+                  ^^^^^^^
+AttributeError: 'dict' object has no attribute 'item'. Did you mean: 'items'?

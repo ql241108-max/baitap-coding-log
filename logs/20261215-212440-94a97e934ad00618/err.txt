@@ -1,0 +1,24 @@
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-yh3gia_7\main.py", line 10, in <module>
+    kq.append(min(m))
+              ^^^^^^
+ValueError: min() iterable argument is empty
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-fdv4tfpv\main.py", line 10, in <module>
+    kq.append(min(m))
+              ^^^^^^
+ValueError: min() iterable argument is empty
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-x9531d62\main.py", line 10, in <module>
+    kq.append(min(m))
+              ^^^^^^
+ValueError: min() iterable argument is empty
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-2z4b0sz9\main.py", line 10, in <module>
+    kq.append(min(m))
+              ^^^^^^
+ValueError: min() iterable argument is empty

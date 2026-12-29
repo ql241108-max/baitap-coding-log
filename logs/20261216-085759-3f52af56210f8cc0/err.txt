@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-jt964_e1\main.py", line 8
+    print(f"{ds[t-1]} and {[ds[t+1]}")
+                                   ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '['
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-gf82no3l\main.py", line 8
+    print(f"{ds[t-1]} and {[ds[t+1]}")
+                                   ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '['
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-yd9em0tc\main.py", line 8
+    print(f"{ds[t-1]} and {[ds[t+1]}")
+                                   ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '['
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-0dlf82yd\main.py", line 8
+    print(f"{ds[t-1]} and {[ds[t+1]}")
+                                   ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '['
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ycjp8acr\main.py", line 8
+    print(f"{ds[t-1]} and {[ds[t+1]}")
+                                   ^
+SyntaxError: closing parenthesis '}' does not match opening parenthesis '['

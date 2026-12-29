@@ -1,0 +1,9 @@
+a=list(map(int,input().split()))
+for i in range(len(a)):
+  if a[i]%2!=0:
+    c.append(a[i])
+    vt.append(i)
+c.sort()
+for j in range(len(vt)):
+  a[vt[i]]=c[i]
+print(a)

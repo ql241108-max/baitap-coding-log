@@ -1,0 +1,45 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-mmx1tgy3\main.py", line 10, in <module>
+    if kt(i)=="True":
+       ^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-mmx1tgy3\main.py", line 2, in kt
+    for i in range(2,i):
+                     ^
+UnboundLocalError: cannot access local variable 'i' where it is not associated with a value
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-7cvdwvzu\main.py", line 10, in <module>
+    if kt(i)=="True":
+       ^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-7cvdwvzu\main.py", line 2, in kt
+    for i in range(2,i):
+                     ^
+UnboundLocalError: cannot access local variable 'i' where it is not associated with a value
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8um4c5us\main.py", line 10, in <module>
+    if kt(i)=="True":
+       ^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-8um4c5us\main.py", line 2, in kt
+    for i in range(2,i):
+                     ^
+UnboundLocalError: cannot access local variable 'i' where it is not associated with a value
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-t77cb7sd\main.py", line 10, in <module>
+    if kt(i)=="True":
+       ^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-t77cb7sd\main.py", line 2, in kt
+    for i in range(2,i):
+                     ^
+UnboundLocalError: cannot access local variable 'i' where it is not associated with a value
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-3nr29cub\main.py", line 10, in <module>
+    if kt(i)=="True":
+       ^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-3nr29cub\main.py", line 2, in kt
+    for i in range(2,i):
+                     ^
+UnboundLocalError: cannot access local variable 'i' where it is not associated with a value

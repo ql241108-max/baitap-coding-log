@@ -1,0 +1,10 @@
+=== #1 ===
+<class 'str'>
+=== #2 ===
+<class 'str'>
+=== #3 ===
+<class 'str'>
+=== #4 ===
+<class 'str'>
+=== #5 ===
+<class 'str'>

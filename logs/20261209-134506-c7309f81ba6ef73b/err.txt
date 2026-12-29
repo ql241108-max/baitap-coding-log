@@ -1,0 +1,63 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-uvu844gp\main.py", line 11, in <module>
+    print(kt(a))
+          ^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-uvu844gp\main.py", line 4, in kt
+    if a[i+1]-a[i]>0 and a[i+2]-a[i+1]<0:
+       ~^^^^^
+TypeError: 'map' object is not subscriptable
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-k302te76\main.py", line 11, in <module>
+    print(kt(a))
+          ^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-k302te76\main.py", line 4, in kt
+    if a[i+1]-a[i]>0 and a[i+2]-a[i+1]<0:
+       ~^^^^^
+TypeError: 'map' object is not subscriptable
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-zad27b28\main.py", line 11, in <module>
+    print(kt(a))
+          ^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-zad27b28\main.py", line 4, in kt
+    if a[i+1]-a[i]>0 and a[i+2]-a[i+1]<0:
+       ~^^^^^
+TypeError: 'map' object is not subscriptable
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ua5a_61a\main.py", line 11, in <module>
+    print(kt(a))
+          ^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ua5a_61a\main.py", line 4, in kt
+    if a[i+1]-a[i]>0 and a[i+2]-a[i+1]<0:
+       ~^^^^^
+TypeError: 'map' object is not subscriptable
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-5ke7g2ml\main.py", line 11, in <module>
+    print(kt(a))
+          ^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-5ke7g2ml\main.py", line 4, in kt
+    if a[i+1]-a[i]>0 and a[i+2]-a[i+1]<0:
+       ~^^^^^
+TypeError: 'map' object is not subscriptable
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-5ilr6gik\main.py", line 11, in <module>
+    print(kt(a))
+          ^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-5ilr6gik\main.py", line 4, in kt
+    if a[i+1]-a[i]>0 and a[i+2]-a[i+1]<0:
+       ~^^^^^
+TypeError: 'map' object is not subscriptable
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-i49dafcf\main.py", line 11, in <module>
+    print(kt(a))
+          ^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-i49dafcf\main.py", line 4, in kt
+    if a[i+1]-a[i]>0 and a[i+2]-a[i+1]<0:
+       ~^^^^^
+TypeError: 'map' object is not subscriptable

@@ -1,0 +1,28 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-lt9zj715\main.py", line 5
+    a=so%10*5
+IndentationError: unexpected indent
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-krectmb9\main.py", line 5
+    a=so%10*5
+IndentationError: unexpected indent
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-t_5xgn05\main.py", line 5
+    a=so%10*5
+IndentationError: unexpected indent
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-5991m_35\main.py", line 5
+    a=so%10*5
+IndentationError: unexpected indent
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-hwoo_m8h\main.py", line 5
+    a=so%10*5
+IndentationError: unexpected indent
+=== #6 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-v1ndqpha\main.py", line 5
+    a=so%10*5
+IndentationError: unexpected indent
+=== #7 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-y2u1r8qk\main.py", line 5
+    a=so%10*5
+IndentationError: unexpected indent

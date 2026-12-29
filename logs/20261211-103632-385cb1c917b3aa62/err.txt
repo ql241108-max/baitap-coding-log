@@ -1,0 +1,36 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-22xh8fzf\main.py", line 11, in <module>
+    print(process_scores(data))
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-22xh8fzf\main.py", line 7, in process_scores
+    if data[ten]>tb:
+       ~~~~^^^^^
+TypeError: list indices must be integers or slices, not str
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-w3qgwqoh\main.py", line 11, in <module>
+    print(process_scores(data))
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-w3qgwqoh\main.py", line 7, in process_scores
+    if data[ten]>tb:
+       ~~~~^^^^^
+TypeError: list indices must be integers or slices, not str
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-bbx0g7a2\main.py", line 11, in <module>
+    print(process_scores(data))
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-bbx0g7a2\main.py", line 7, in process_scores
+    if data[ten]>tb:
+       ~~~~^^^^^
+TypeError: list indices must be integers or slices, not str
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-uh2qmu5h\main.py", line 11, in <module>
+    print(process_scores(data))
+          ^^^^^^^^^^^^^^^^^^^^
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-uh2qmu5h\main.py", line 7, in process_scores
+    if data[ten]>tb:
+       ~~~~^^^^^
+TypeError: list indices must be integers or slices, not str

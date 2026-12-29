@@ -1,0 +1,30 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-s84rt_xl\main.py", line 2, in <module>
+    chu=[A,B,C,D]
+         ^
+NameError: name 'A' is not defined
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-fmgd_3ed\main.py", line 2, in <module>
+    chu=[A,B,C,D]
+         ^
+NameError: name 'A' is not defined
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-4g922fpd\main.py", line 2, in <module>
+    chu=[A,B,C,D]
+         ^
+NameError: name 'A' is not defined
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-a8bus0bp\main.py", line 2, in <module>
+    chu=[A,B,C,D]
+         ^
+NameError: name 'A' is not defined
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\uet-run-h11vl8d5\main.py", line 2, in <module>
+    chu=[A,B,C,D]
+         ^
+NameError: name 'A' is not defined

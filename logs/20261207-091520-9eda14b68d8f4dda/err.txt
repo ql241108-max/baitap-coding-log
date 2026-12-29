@@ -1,0 +1,25 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-orf02lvo\main.py", line 8
+    kq.append((b,a
+              ^
+SyntaxError: '(' was never closed
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-7swt6qhl\main.py", line 8
+    kq.append((b,a
+              ^
+SyntaxError: '(' was never closed
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-9v34szrw\main.py", line 8
+    kq.append((b,a
+              ^
+SyntaxError: '(' was never closed
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-pyzav7rj\main.py", line 8
+    kq.append((b,a
+              ^
+SyntaxError: '(' was never closed
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-wct5_x2h\main.py", line 8
+    kq.append((b,a
+              ^
+SyntaxError: '(' was never closed

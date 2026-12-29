@@ -1,0 +1,42 @@
+=== #1 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-2n087f0o\main.py", line 6, in <module>
+    if a[j]==max(a[bd,len(a)-4+i]):
+                 ~^^^^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not tuple
+=== #2 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-3y1c7hnl\main.py", line 6, in <module>
+    if a[j]==max(a[bd,len(a)-4+i]):
+                 ~^^^^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not tuple
+=== #3 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ahmawygo\main.py", line 6, in <module>
+    if a[j]==max(a[bd,len(a)-4+i]):
+                 ~^^^^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not tuple
+=== #4 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-m1ng4zwe\main.py", line 6, in <module>
+    if a[j]==max(a[bd,len(a)-4+i]):
+                 ~^^^^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not tuple
+=== #5 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-rvny1n_z\main.py", line 6, in <module>
+    if a[j]==max(a[bd,len(a)-4+i]):
+                 ~^^^^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not tuple
+=== #6 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-jvbldx6_\main.py", line 6, in <module>
+    if a[j]==max(a[bd,len(a)-4+i]):
+                 ~^^^^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not tuple
+=== #7 ===
+Traceback (most recent call last):
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ur2_qynf\main.py", line 6, in <module>
+    if a[j]==max(a[bd,len(a)-4+i]):
+                 ~^^^^^^^^^^^^^^^
+TypeError: list indices must be integers or slices, not tuple

@@ -1,0 +1,35 @@
+=== #1 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-6wm3_pz_\main.py", line 4
+    if (a[i+1]-a[i])!==(a[i+2]-a[i+1]):
+                      ^
+SyntaxError: invalid syntax
+=== #2 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-40cm3ij_\main.py", line 4
+    if (a[i+1]-a[i])!==(a[i+2]-a[i+1]):
+                      ^
+SyntaxError: invalid syntax
+=== #3 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-v75in_nj\main.py", line 4
+    if (a[i+1]-a[i])!==(a[i+2]-a[i+1]):
+                      ^
+SyntaxError: invalid syntax
+=== #4 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-kbotog7p\main.py", line 4
+    if (a[i+1]-a[i])!==(a[i+2]-a[i+1]):
+                      ^
+SyntaxError: invalid syntax
+=== #5 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-cs22wchl\main.py", line 4
+    if (a[i+1]-a[i])!==(a[i+2]-a[i+1]):
+                      ^
+SyntaxError: invalid syntax
+=== #6 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-ck8devyr\main.py", line 4
+    if (a[i+1]-a[i])!==(a[i+2]-a[i+1]):
+                      ^
+SyntaxError: invalid syntax
+=== #7 ===
+  File "C:\Users\DELL75~1\AppData\Local\Temp\py-run-374mmba4\main.py", line 4
+    if (a[i+1]-a[i])!==(a[i+2]-a[i+1]):
+                      ^
+SyntaxError: invalid syntax
